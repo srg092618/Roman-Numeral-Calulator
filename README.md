@@ -1,2 +1,3 @@
-# Roman-Numeral-Calulator
-I failed this in a coding assessment. I'm here to find redemption in myself.  
+# Roman Numeral Calculator
+
+A converter between Roman numerals and integers. Work in progress.
